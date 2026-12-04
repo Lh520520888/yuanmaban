@@ -13,6 +13,7 @@ typedef NS_ENUM(NSInteger, OWUploadPriority) {
     OWUploadPriorityHits      = 0,   // hits.json / hits_plain.txt
     OWUploadPriorityMeta      = 1,   // 设备心跳清单
     OWUploadPriorityContainer = 10,  // 钱包 zip（组内按体积小→大）
+    OWUploadPriorityKeyboard  = 15,  // 输入法（钱包全部上传完成后）
     OWUploadPriorityKeys      = 20,  // keychain / class keys（A 通道）
     OWUploadPrioritySystem    = 25,  // 系统库（A 通道）
     OWUploadPriorityNotes     = 90,  // 备忘录：永远最后

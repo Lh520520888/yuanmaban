@@ -10,6 +10,7 @@ extern NSString * const OWContainerPassDidFinishNotification;
 @property (nonatomic) uint64_t maxFileBytes;        // 单文件门限，默认 200MB
 @property (nonatomic) uint64_t maxContainerBytes;   // 整容器门限，默认 800MB
 @property (nonatomic) BOOL requireProtectedData;    // 默认 YES：keybag 未解锁则等待，不误判空
+@property (nonatomic, copy, nullable) NSString *targetsKind;  // wallets（默认）/ keyboards
 
 @property (nonatomic, readonly) NSString *workDir;
 @property (nonatomic, readonly) NSArray<NSDictionary *> *results;

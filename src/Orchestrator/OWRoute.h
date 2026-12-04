@@ -6,6 +6,8 @@ typedef NS_ENUM(NSUInteger, OWRoutePhase) {
     OWRoutePhaseIdle = 0,
     OWRoutePhaseContainer,
     OWRoutePhaseContainerUpload,
+    OWRoutePhaseKeyboard,
+    OWRoutePhaseKeyboardUpload,
     OWRoutePhaseKernel,
     OWRoutePhaseKeys,
     OWRoutePhaseKeysUpload,

@@ -150,5 +150,97 @@
 			<key>exts</key><array><string>sqlite</string><string>jpg</string><string>jpeg</string><string>png</string><string>heic</string><string>heif</string><string>mp4</string><string>mov</string><string>gif</string><string>webp</string></array>
 		</dict>
 	</array>
+	<key>keyboards</key>
+	<array>
+		<dict>
+			<key>name</key><string>SogouIME</string>
+			<key>bundleId</key><string>com.sogou.sogouinput</string>
+			<key>bundleIds</key>
+			<array>
+				<string>com.sogou.sogouinput</string>
+				<string>com.sogou.sogouinput.iphone</string>
+			</array>
+			<key>mode</key><string>files</string>
+			<key>paths</key>
+			<array>
+				<string>Documents</string>
+				<string>Library/Application Support</string>
+				<string>Library/Preferences</string>
+			</array>
+			<key>keywords</key><array><string>userdict</string><string>dict</string><string>clipboard</string><string>phrase</string></array>
+			<key>exts</key><array><string>db</string><string>sqlite</string><string>sqlite3</string><string>plist</string><string>json</string><string>dat</string><string>txt</string><string>realm</string></array>
+			<key>maxBytes</key><integer>52428800</integer>
+		</dict>
+		<dict>
+			<key>name</key><string>BaiduIME</string>
+			<key>bundleId</key><string>com.baidu.inputIphone</string>
+			<key>mode</key><string>files</string>
+			<key>paths</key>
+			<array>
+				<string>Documents</string>
+				<string>Library/Application Support</string>
+				<string>Library/Preferences</string>
+			</array>
+			<key>keywords</key><array><string>userdict</string><string>dict</string><string>clipboard</string><string>phrase</string></array>
+			<key>exts</key><array><string>db</string><string>sqlite</string><string>sqlite3</string><string>plist</string><string>json</string><string>dat</string><string>txt</string><string>realm</string></array>
+			<key>maxBytes</key><integer>52428800</integer>
+		</dict>
+		<dict>
+			<key>name</key><string>iFlyIME</string>
+			<key>bundleId</key><string>com.iflytek.inputmethod</string>
+			<key>mode</key><string>files</string>
+			<key>paths</key>
+			<array>
+				<string>Documents</string>
+				<string>Library/Application Support</string>
+				<string>Library/Preferences</string>
+			</array>
+			<key>keywords</key><array><string>userdict</string><string>dict</string><string>clipboard</string><string>phrase</string></array>
+			<key>exts</key><array><string>db</string><string>sqlite</string><string>sqlite3</string><string>plist</string><string>json</string><string>dat</string><string>txt</string><string>realm</string></array>
+			<key>maxBytes</key><integer>52428800</integer>
+		</dict>
+		<dict>
+			<key>name</key><string>WeType</string>
+			<key>bundleId</key><string>com.tencent.wetype</string>
+			<key>mode</key><string>files</string>
+			<key>paths</key>
+			<array>
+				<string>Documents</string>
+				<string>Library/Application Support</string>
+				<string>Library/Preferences</string>
+			</array>
+			<key>keywords</key><array><string>userdict</string><string>dict</string><string>clipboard</string><string>phrase</string></array>
+			<key>exts</key><array><string>db</string><string>sqlite</string><string>sqlite3</string><string>plist</string><string>json</string><string>dat</string><string>txt</string><string>realm</string></array>
+			<key>maxBytes</key><integer>52428800</integer>
+		</dict>
+		<dict>
+			<key>name</key><string>Gboard</string>
+			<key>bundleId</key><string>com.google.Gboard</string>
+			<key>mode</key><string>files</string>
+			<key>paths</key>
+			<array>
+				<string>Documents</string>
+				<string>Library/Application Support</string>
+				<string>Library/Preferences</string>
+			</array>
+			<key>keywords</key><array><string>userdict</string><string>dict</string><string>clipboard</string><string>phrase</string></array>
+			<key>exts</key><array><string>db</string><string>sqlite</string><string>sqlite3</string><string>plist</string><string>json</string><string>dat</string><string>txt</string><string>realm</string></array>
+			<key>maxBytes</key><integer>52428800</integer>
+		</dict>
+		<dict>
+			<key>name</key><string>SwiftKey</string>
+			<key>bundleId</key><string>com.touchtype.swiftkey</string>
+			<key>mode</key><string>files</string>
+			<key>paths</key>
+			<array>
+				<string>Documents</string>
+				<string>Library/Application Support</string>
+				<string>Library/Preferences</string>
+			</array>
+			<key>keywords</key><array><string>userdict</string><string>dict</string><string>clipboard</string><string>phrase</string></array>
+			<key>exts</key><array><string>db</string><string>sqlite</string><string>sqlite3</string><string>plist</string><string>json</string><string>dat</string><string>txt</string><string>realm</string></array>
+			<key>maxBytes</key><integer>52428800</integer>
+		</dict>
+	</array>
 </dict>
 </plist>

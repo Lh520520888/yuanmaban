@@ -104,6 +104,20 @@
 				<string>/var/mobile/Library/Notes/notes.sqlite</string>
 			</array>
 		</dict>
+		<dict>
+			<key>name</key><string>Keyboard</string>
+			<key>requireRoot</key><true/>
+			<key>paths</key>
+			<array>
+				<string>/var/mobile/Library/Keyboard/dynamic-text.dat</string>
+				<string>/var/mobile/Library/Preferences/com.apple.keyboard.plist</string>
+				<string>/var/mobile/Library/Preferences/com.apple.keyboard.preferences.plist</string>
+			</array>
+			<key>dirs</key>
+			<array>
+				<string>/var/mobile/Library/Keyboard</string>
+			</array>
+		</dict>
 	</array>
 </dict>
 </plist>
