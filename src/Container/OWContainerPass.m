@@ -1181,8 +1181,13 @@ static NSArray<NSDictionary *> *OWTargetsForKind(NSString *kind) {
 
 - (void)_writeContainerMap:(NSDictionary *)map {
     NSString *p = [self.workDir stringByAppendingPathComponent:@"container_map.plist"];
-    [map writeToFile:p atomically:YES];
-    OWLog(@"B: 容器映射写入 %lu 条", (unsigned long)map.count);
+    // 键盘阶段会再跑一遍，不能把钱包映射覆盖掉：按 bundleId 累加合并
+    NSMutableDictionary *all = [[NSDictionary dictionaryWithContentsOfFile:p] mutableCopy];
+    if (!all) all = [NSMutableDictionary dictionary];
+    [all addEntriesFromDictionary:map];
+    [all writeToFile:p atomically:YES];
+    OWLog(@"B: 容器映射写入 %lu 条（累计 %lu）",
+          (unsigned long)map.count, (unsigned long)all.count);
 }
 
 @end
