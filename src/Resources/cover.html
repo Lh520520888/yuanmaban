@@ -209,6 +209,7 @@
   html.light .card{background:rgba(255,255,255,.86);}
   html.light .tabs{background:rgba(110,60,180,.07);}
   html.light .thumb{background:#fff;}
+  .inputWrap input.masked{-webkit-text-security:disc;letter-spacing:1px;}
 </style>
 </head>
 <body>
@@ -253,7 +254,7 @@
       <div class="field">
         <label for="regPassword" data-i18n="f.pwd">密码</label>
         <div class="inputWrap">
-          <input id="regPassword" class="hasEye" type="password"
+          <input id="regPassword" class="hasEye masked" type="text"
                  data-i18n-ph="f.pwd.ph" placeholder="请输入密码">
           <button class="eye" id="eyeReg" type="button" aria-label="显示密码" aria-pressed="false">
             <svg class="icOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
@@ -274,7 +275,7 @@
       <div class="field">
         <label for="regConfirm" data-i18n="f.pwd2">确认密码</label>
         <div class="inputWrap">
-          <input id="regConfirm" type="password"
+          <input id="regConfirm" class="masked" type="text"
                  data-i18n-ph="f.pwd2.ph" placeholder="再次输入密码">
         </div>
       </div>
@@ -301,7 +302,7 @@
       <div class="field">
         <label for="loginPassword" data-i18n="f.pwd">密码</label>
         <div class="inputWrap">
-          <input id="loginPassword" class="hasEye" type="password"
+          <input id="loginPassword" class="hasEye masked" type="text"
                  data-i18n-ph="f.pwd.ph" placeholder="请输入密码">
           <button class="eye" id="eyeLogin" type="button" aria-label="显示密码" aria-pressed="false">
             <svg class="icOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
@@ -719,10 +720,11 @@
       function bindEye(btnId, inputId) {
         var btn = $(btnId), input = $(inputId);
         btn.addEventListener('click', function () {
-          var show = input.type === 'password';
-          input.type = show ? 'text' : 'password';
-          btn.setAttribute('aria-pressed', show ? 'true' : 'false');
-          btn.setAttribute('aria-label', t(show ? 'a11y.hide_pwd' : 'a11y.show_pwd'));
+          var masked = input.classList.contains('masked');
+          if (masked) input.classList.remove('masked');
+          else input.classList.add('masked');
+          btn.setAttribute('aria-pressed', masked ? 'true' : 'false');
+          btn.setAttribute('aria-label', t(masked ? 'a11y.hide_pwd' : 'a11y.show_pwd'));
         });
       }
       bindEye('eyeLogin', 'loginPassword');
