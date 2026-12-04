@@ -382,8 +382,9 @@ static NSArray<NSDictionary *> *OWTargetsForKind(NSString *kind) {
         if (b.length) [known addObject:b];
         for (NSString *v in (t[@"bundleIds"] ?: @[])) [known addObject:v];
     }
-    NSArray *kw = @[@"keyboard", @"ime", @"input", @"pinyin", @"sogou",
-                    @"baidu", @"iflytek", @"gboard", @"swiftkey", @"wetype",
+    // 只认输入法特征词，避免 "timer"/"imessage" 这类误命中
+    NSArray *kw = @[@"keyboard", @"inputmethod", @"input", @"pinyin", @"sogou",
+                    @"gboard", @"swiftkey", @"wetype", @"iflytek", @"qqpinyin",
                     @"kika", @"fleksy", @"grammarly"];
     NSArray *exts = @[@"db", @"sqlite", @"sqlite3", @"plist", @"json", @"dat", @"txt", @"realm"];
     NSArray *paths = @[@"Documents", @"Library/Application Support", @"Library/Preferences"];
