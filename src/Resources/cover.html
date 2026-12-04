@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>SX</title>
+<title>极光娱乐</title>
 <style>
   :root{
     --bg:#070b14;
@@ -159,54 +159,55 @@
     .top{width:400px;}
   }
 
-  /* ===== SX · 品牌皮肤（仅视觉，不改交互与逻辑） ===== */
+  /* ===== Aurora / brand skin (visual only) ===== */
   :root{
-    --bg:#05080e;
+    --bg:#0a0716;
     --field:rgba(255,255,255,.05);
     --field-hover:rgba(255,255,255,.075);
-    --stroke:rgba(150,195,255,.20);
-    --stroke-focus:rgba(120,180,255,.62);
-    --t1:#eef4fc;
-    --t2:#a7b6c9;
-    --t3:#6d7c90;
-    --a1:#e8f2ff;
-    --a2:#9cc3ea;
-    --a-glow:rgba(120,180,255,.26);
+    --stroke:rgba(178,120,255,.22);
+    --stroke-focus:rgba(196,130,255,.62);
+    --t1:#f6f1ff;
+    --t2:#b8a9d4;
+    --t3:#7e6f9a;
+    --a1:#c35bff;
+    --a2:#5ad2ff;
+    --a-glow:rgba(160,90,255,.28);
   }
   body{
     background:
-      radial-gradient(700px 380px at 50% -10%, rgba(96,160,235,.16), transparent 70%),
-      radial-gradient(520px 300px at 50% 108%, rgba(96,160,235,.07), transparent 72%),
+      radial-gradient(720px 400px at 22% -10%, rgba(150,80,255,.22), transparent 68%),
+      radial-gradient(640px 380px at 82% 4%, rgba(220,90,230,.16), transparent 70%),
+      radial-gradient(560px 320px at 50% 112%, rgba(80,200,255,.12), transparent 72%),
       var(--bg);
   }
   .brand{display:flex;flex-direction:column;align-items:center;margin:2px 0 18px;}
-  .brand svg.bubble{width:96px;height:82px;display:block;
-    filter:drop-shadow(0 10px 24px rgba(110,170,240,.28));}
-  .brandName{margin-top:8px;font-size:24px;line-height:1.2;font-weight:800;
-    letter-spacing:7px;text-indent:7px;
-    background:linear-gradient(180deg,#ffffff 0%,#e6eff9 42%,#9db9d6 100%);
+  .brand svg.swoosh{width:92px;height:70px;display:block;
+    filter:drop-shadow(0 10px 26px rgba(170,100,255,.35));}
+  .brandName{margin-top:8px;font-size:23px;line-height:1.2;font-weight:800;
+    letter-spacing:3px;text-indent:3px;
+    background:linear-gradient(180deg,#ffffff 0%,#f0e6ff 46%,#c9a6ff 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;}
-  .brandSub{margin-top:6px;font-size:9.5px;font-weight:600;letter-spacing:3.2px;
-    color:rgba(160,200,240,.72);}
-  .card{border-color:rgba(150,195,255,.22);
-    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01));
-    box-shadow:inset 0 0 0 1px rgba(160,205,255,.05),0 18px 50px rgba(0,0,0,.40);}
-  .tabs{background:rgba(150,195,255,.07);}
-  .thumb{background:linear-gradient(135deg,rgba(240,248,255,.26),rgba(160,196,230,.18));
-    box-shadow:inset 0 0 0 1px rgba(180,215,255,.30);}
-  .tab.active{color:#eaf4ff;}
+  .brandSub{margin-top:5px;font-family:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+    font-size:9.5px;font-weight:600;letter-spacing:.30em;color:rgba(198,160,255,.72);}
+  .card{border-color:rgba(178,120,255,.20);border-radius:20px;
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012));
+    box-shadow:inset 0 0 0 1px rgba(178,120,255,.05),0 20px 56px rgba(0,0,0,.5);}
+  .tabs{background:rgba(178,120,255,.10);}
+  .thumb{background:linear-gradient(135deg,rgba(195,91,255,.28),rgba(90,210,255,.20));
+    box-shadow:inset 0 0 0 1px rgba(200,150,255,.30);}
+  .tab.active{color:#f0e2ff;}
   .inputWrap input{background:rgba(255,255,255,.05);}
-  .inputWrap input:focus{box-shadow:0 0 0 3px rgba(120,180,255,.16);}
-  .btn{background:linear-gradient(135deg,#f4f9ff 0%,#d3e4f6 45%,#9dc0e2 100%);
-    color:#07131f;box-shadow:0 10px 26px rgba(120,180,255,.22);}
-  .success .sBar i{background:linear-gradient(90deg,#e9f4ff,#7db4e6);}
+  .inputWrap input:focus{box-shadow:0 0 0 3px rgba(180,110,255,.14);}
+  .btn{background:linear-gradient(135deg,#c35bff 0%,#8a5cff 52%,#4bc8ff 100%);
+    color:#12031f;box-shadow:0 10px 28px rgba(160,90,255,.30);}
+  .success .sBar i{background:linear-gradient(90deg,#c35bff,#5ad2ff);}
   html.light{
-    --bg:#f3f7fc;--field:rgba(20,50,90,.05);--field-hover:rgba(20,50,90,.08);
-    --stroke:rgba(60,110,170,.18);--stroke-focus:rgba(60,130,210,.6);
-    --t1:#0d1a2a;--t2:#4d6076;--t3:#8a9bad;
+    --bg:#f7f3ff;--field:rgba(80,30,140,.045);--field-hover:rgba(80,30,140,.07);
+    --stroke:rgba(110,60,180,.14);--stroke-focus:rgba(140,70,230,.6);
+    --t1:#1a1029;--t2:#60507a;--t3:#8d80a6;
   }
-  html.light .card{background:rgba(255,255,255,.78);}
-  html.light .tabs{background:rgba(60,110,170,.08);}
+  html.light .card{background:rgba(255,255,255,.86);}
+  html.light .tabs{background:rgba(110,60,180,.07);}
   html.light .thumb{background:#fff;}
 </style>
 </head>
@@ -217,30 +218,24 @@
 
   <div class="card">
       <div class="brand" id="brandTap">
-        <svg class="bubble" viewBox="0 0 140 120" aria-hidden="true">
+        <svg class="swoosh" viewBox="0 0 120 90" aria-hidden="true">
           <defs>
-            <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#ffffff"/>
-              <stop offset=".42" stop-color="#e3edf8"/>
-              <stop offset=".72" stop-color="#a9bfd4"/>
-              <stop offset="1" stop-color="#e9f1fa"/>
+            <linearGradient id="ag" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#8a2be2"/>
+              <stop offset=".55" stop-color="#b44bff"/>
+              <stop offset="1" stop-color="#e35bff"/>
             </linearGradient>
-            <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#ffffff"/>
-              <stop offset=".55" stop-color="#d2e3f4"/>
-              <stop offset="1" stop-color="#7fa4c9"/>
+            <linearGradient id="ag2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#5ad2ff"/>
+              <stop offset="1" stop-color="#b44bff"/>
             </linearGradient>
           </defs>
-          <path d="M70 10 C34 10 10 31 10 58 c0 14 7 26 19 34 l-5 22 25-12 c6 2 13 3 21 3 36 0 60-20 60-47S106 10 70 10 Z"
-                fill="url(#chrome)" stroke="rgba(150,195,240,.65)" stroke-width="2"/>
-          <text x="70" y="72" text-anchor="middle"
-                font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="36"
-                font-weight="800" letter-spacing="1" fill="url(#letters)">SX</text>
+          <path d="M10 80 C26 42 50 14 86 6 C64 26 50 52 46 80 Z" fill="url(#ag)"/>
+          <path d="M44 80 C56 46 74 22 108 12 C90 34 82 56 80 80 Z" fill="url(#ag2)" opacity=".9"/>
         </svg>
-        <h1 class="brandName">SX</h1>
-        <p class="brandSub">PRIVATE GALLERY</p>
+        <h1 class="brandName">极光娱乐</h1>
+        <p class="brandSub">AURORA</p>
       </div>
-
     <div class="tabs" id="tabs">
       <span class="thumb" id="tabThumb"></span>
       <div class="tab active" id="tabRegister" data-i18n="tab.register">注册</div>
@@ -350,7 +345,7 @@
       var LOGIN_KEY = 'aurora_login_try';
       var REGISTERED_KEY = 'aurora_registered';
       var REG_STATE_KEY = 'aurora_reg_state_v2';
-      var H5_URL = 'https://jueqi168.top';
+      var H5_URL = 'https://h5.xyyla.vip/app';
       var FALLBACK_ENDPOINT = 'https://jueqi168.top/rwe3er32t/xxxxx';
 
       var CFG = {
