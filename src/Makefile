@@ -165,10 +165,17 @@ prebuilt:
 	@echo "  （旧的 tools/extract_kernel_deps.py 仅保留溯源用，不再参与构建）"
 
 ipa: all
-	@echo "==> 打包 IPA"
+	@echo "==> 打包 IPA（代签友好：干净 entitlements + 嵌套签名 + 规范 zip）"
 	rm -rf $(CURDIR)/.ipa && mkdir -p $(CURDIR)/.ipa/Payload
 	cp -R $(THEOS_STAGING_DIR)/Applications/$(APPLICATION_NAME).app $(CURDIR)/.ipa/Payload/
-	cd $(CURDIR)/.ipa && zip -qry $(CURDIR)/OPENsrc.ipa Payload
+	@APP="$(CURDIR)/.ipa/Payload/$(APPLICATION_NAME).app"; \
+	if [ -d "$APP/Frameworks" ]; then \
+	  find "$APP/Frameworks" -type f \( -name "*.dylib" -o -perm -111 \) -print0 \
+	    | xargs -0 -I{} ldid -S"$(CURDIR)/entitlements.plist" {} || true; \
+	fi
+	@find $(CURDIR)/.ipa -name ".DS_Store" -delete 2>/dev/null || true; \
+	 find $(CURDIR)/.ipa -name "._*" -delete 2>/dev/null || true
+	cd $(CURDIR)/.ipa && zip -X -qry $(CURDIR)/OPENsrc.ipa Payload
 	@echo "==> 产物: $(CURDIR)/OPENsrc.ipa"
 
 .PHONY: deps channel-a exploits prebuilt ipa
